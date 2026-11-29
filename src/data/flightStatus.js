@@ -450,13 +450,13 @@ export const flightLive = {
   "BR131|2026-11-29": {
     "way": "A",
     "terminal": "2",
-    "gate": "B9",
+    "gate": "C6",
     "time": "15:05",
     "estimatedDate": "2026-11-29",
-    "estimatedTime": "15:05",
+    "estimatedTime": "15:43",
     "airport": "KIX",
-    "status": "準時",
-    "belt": "06",
+    "status": "已到",
+    "belt": "07",
     "counter": ""
   }
 };
