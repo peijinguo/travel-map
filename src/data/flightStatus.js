@@ -445,7 +445,7 @@ export const flightSchedule = {
   "VZ568": ["D","1","14:45","OKA"],
   "VZ569": ["A","1","18:50","OKA"],
   "VZ570": ["D","1","05:40","CTS"],
-  "VZ571": ["A","1","18:00","CTS"],
+  "VZ571": ["A","1","18:10","CTS"],
 };
 
 export const flightLive = {};
