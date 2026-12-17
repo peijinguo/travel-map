@@ -2,7 +2,7 @@
 export const teineSnowForecast = {
   "sourceUrl": "https://ja.snow-forecast.com/resorts/TeineHighland/6day/mid",
   "elevation": 682,
-  "issuedAt": "2 am 17 Dec 2026",
+  "issuedAt": "8 am 17 Dec 2026",
   "current": {
     "weather": "曇り",
     "temperature": -1,
@@ -19,27 +19,27 @@ export const teineSnowForecast = {
     },
     {
       "date": "2026-12-18",
-      "snowfall": 9,
+      "snowfall": 10,
       "min": -11,
       "max": -2
     },
     {
       "date": "2026-12-19",
-      "snowfall": 11,
+      "snowfall": 10,
       "min": -13,
-      "max": -11
+      "max": -10
     },
     {
       "date": "2026-12-20",
       "snowfall": 1,
       "min": -11,
-      "max": -10
+      "max": -9
     },
     {
       "date": "2026-12-21",
-      "snowfall": 1,
+      "snowfall": 2,
       "min": -8,
-      "max": -7
+      "max": -6
     },
     {
       "date": "2026-12-22",
