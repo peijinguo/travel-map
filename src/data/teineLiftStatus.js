@@ -1,6 +1,6 @@
 // 此檔案由 scripts/sync-teine-lift-status.mjs 自動產生，請勿手動修改。
 export const teineLiftStatus = {
-  "updatedAt": "2026.12.18 8:55",
+  "updatedAt": "2026.12.18 9:12",
   "sourceUrl": "https://sapporo-teine.com/snow/gelande-report",
   "lifts": [
     {
@@ -107,7 +107,7 @@ export const teineLiftStatus = {
       "id": "HZ-4",
       "zone": "Highland Zone",
       "officialName": "北かべ",
-      "status": "關閉"
+      "status": "開放"
     },
     {
       "id": "HZ-5",
