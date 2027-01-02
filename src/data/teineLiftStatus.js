@@ -1,6 +1,6 @@
 // 此檔案由 scripts/sync-teine-lift-status.mjs 自動產生，請勿手動修改。
 export const teineLiftStatus = {
-  "updatedAt": "2027.01.02 8:56",
+  "updatedAt": "2027.01.02 12:48",
   "sourceUrl": "https://sapporo-teine.com/snow/gelande-report",
   "lifts": [
     {
@@ -16,8 +16,8 @@ export const teineLiftStatus = {
       "zone": "Highland Zone",
       "name": "Panorama No. 2",
       "officialName": "パノラマ2号",
-      "status": "運行予定",
-      "detail": "9:00〜15:30 運行予定"
+      "status": "運行中",
+      "detail": "9:00〜15:30 運行中"
     },
     {
       "id": 3,
@@ -40,8 +40,8 @@ export const teineLiftStatus = {
       "zone": "Olympia Zone",
       "name": "Eight Gondola",
       "officialName": "エイトゴンドラ",
-      "status": "運行中",
-      "detail": "9:00〜15:30 運行中"
+      "status": "天候調查中",
+      "detail": "9:00〜15:30 天候調査中"
     },
     {
       "id": 6,
@@ -56,8 +56,8 @@ export const teineLiftStatus = {
       "zone": "Olympia Zone",
       "name": "Shirakaba No. 2 Lift",
       "officialName": "白樺第2リフト",
-      "status": "運行中",
-      "detail": "9:00〜16:00 運行中"
+      "status": "天候調查中",
+      "detail": "9:00〜16:00 天候調査中"
     },
     {
       "id": 8,
@@ -80,8 +80,8 @@ export const teineLiftStatus = {
       "zone": "Olympia Zone",
       "name": "Snow Escalator",
       "officialName": "スノーエスカレーター",
-      "status": "運行予定",
-      "detail": "10:00〜16:00 運行予定"
+      "status": "運行中",
+      "detail": "10:00〜16:00 運行中"
     }
   ],
   "courses": [
